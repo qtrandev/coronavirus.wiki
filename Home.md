@@ -2,6 +2,11 @@
 
 https://www.appropedia.org/Principles_for_an_Equitable_and_Effective_Crisis_Response
 
+## Florida Department of Health
+
+* Dashboard: https://fdoh.maps.arcgis.com/apps/opsdashboard/index.html#/8d0de33f260d444c852a615dc7837c86
+* PDF: https://floridadisaster.org/globalassets/covid19/dailies/covid-19-data---daily-report-2020-03-29-1002.pdf
+
 ## Cases
 
 https://wsvn.com/news/local/covid-19-cases-broken-down-by-city/
