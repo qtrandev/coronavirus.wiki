@@ -2,6 +2,7 @@
 
 * https://www.appropedia.org/Principles_for_an_Equitable_and_Effective_Crisis_Response
 * https://www.sun-sentinel.com/coronavirus/fl-ne-south-florida-coronavirus-survival-guide-20200322-omsr3ta3ifaaxczi6ntiml4qii-story.html
+* Testing sites: https://www.sun-sentinel.com/coronavirus/fl-ne-coronavirus-drive-through-testing-south-florida-20200320-vhu64lpmx5d7tjgr5zastjim3a-story.html
 
 ## Florida Department of Health
 
