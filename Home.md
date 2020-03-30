@@ -9,6 +9,10 @@
 * Dashboard: https://fdoh.maps.arcgis.com/apps/opsdashboard/index.html#/8d0de33f260d444c852a615dc7837c86
 * PDF: https://floridadisaster.org/globalassets/covid19/dailies/covid-19-data---daily-report-2020-03-29-1002.pdf
 
+## Focus Areas
+* Lack of facemasks, shields, and gowns for medical professionals
+* Lack for testing for those infected
+* Businesses closing down due to lack of money and unemployment
 ## Cases
 
 https://wsvn.com/news/local/covid-19-cases-broken-down-by-city/
