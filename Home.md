@@ -1,6 +1,7 @@
 ## Links to consider
 
-https://www.appropedia.org/Principles_for_an_Equitable_and_Effective_Crisis_Response
+* https://www.appropedia.org/Principles_for_an_Equitable_and_Effective_Crisis_Response
+* https://www.sun-sentinel.com/coronavirus/fl-ne-south-florida-coronavirus-survival-guide-20200322-omsr3ta3ifaaxczi6ntiml4qii-story.html
 
 ## Florida Department of Health
 
