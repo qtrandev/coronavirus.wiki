@@ -13,6 +13,10 @@
 * Lack of facemasks, shields, and gowns for medical professionals
 * Lack for testing for those infected
 * Businesses closing down due to lack of money and unemployment
+
+## APIs
+* Add list of known APIs here
+
 ## Cases
 
 https://wsvn.com/news/local/covid-19-cases-broken-down-by-city/
