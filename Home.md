@@ -93,3 +93,7 @@ Summerland Key, Monroe 1
 Pinecrest, Dade 1  
 Cleveland, Dade 1  
 Fisher Island, Dade 1  
+
+## Hospitals
+https://www.sun-sentinel.com/coronavirus/fl-ne-florida-coronavirus-hospital-bed-capacities-maps-20200329-6thwslpdlvd37ieizzwed5vcfy-htmlstory.html
+
