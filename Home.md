@@ -25,66 +25,71 @@ https://wsvn.com/news/local/covid-19-cases-broken-down-by-city/
 
 Below are the amount of positive COVID-19, coronavirus, cases by city:
 
-Update 3/28/20 5 p.m.
+Update 3/30/20 10 a.m.
 
-Miami 603  
-Hollywood 305  
-Fort Lauderdale 174  
-Hialeah 134  
-Miami Beach 118  
-Miramar 50  
-North Miami Beach 30  
-Davie 29  
-Coral Gables 24  
-Miami Gardens 23  
-Pompano Beach 23  
-Aventura 21  
-Plantation 21  
-Weston 21  
-South Miami 21  
-Missing 20  
-Coral Springs 20  
-Homestead 19  
-Wilton Manors 19  
-Hallandale 18  
-Missing 16  
-Key Biscayne 16  
-Oakland Park 16  
-Doral 14  
-Pembroke Pines 12  
-Key West 12  
-Opa Locka 12  
-North Miami 11  
-Sunrise 11  
-Tamarac 10  
-Deerfield Beach 9  
-Parkland 9  
-Margate 7  
-Bal Harbour 6  
-North Lauderdale 6  
-Miami Lakes 5  
-Key Largo 4  
-Coconut Creek 4  
-Palmetto Bay 4  
-Lauderhill 4  
-Cooper City 3  
-Dania 3  
-Coconut Grove 3  
-Lauderdale Lakes 3  
-Surfside 3  
-Hallandale Beach 2  
-Biscayne Park 2  
-Golden Beach 2  
-Miami Shores 2  
-Davie 1  
-Pinecrest 1  
-Summerland Key 1  
-El Portal 1  
-Islamorada 1  
-Tavernier 1  
-Sunny Isles Beach 1  
-Carol City 1  
-Aventura 1  
-Cleveland 1  
-Bay Harbor Islands 1  
-Fisher Island 1  
+Miami, Dade 1,047  
+Hollywood, Broward 405  
+Fort Lauderdale, Broward 295  
+Miami Beach, Dade 236  
+Hialeah, Dade 221  
+Miramar, Broward 69  
+North Miami Beach, Dade 47  
+Homestead, Dade 46  
+Pompano Beach, Broward 46  
+Miami Gardens, Dade 43  
+Davie, Broward 42  
+Plantation, Broward 36  
+Coral Gables, Dade 36  
+Coral Springs, Broward 32  
+Weston, Broward 32  
+Aventura, Dade 30  
+Hallandale, Broward 27  
+Doral, Dade 24  
+North Miami, Dade 24  
+South Miami, Dade 23  
+Oakland Park, Broward 23  
+Wilton Manors, Broward 23  
+Opa Locka, Dade 23  
+Missing, Broward 22  
+Key Biscayne, Dade 20  
+Tamarac, Broward 18  
+Missing, Dade 18  
+Sunrise, Broward 17  
+Pembroke Pines, Broward 16  
+Deerfield Beach, Broward 15  
+Key West, Monroe 14  
+Miami Lakes, Dade 11  
+Parkland, Broward 11  
+Margate, Broward 9  
+Bal Harbour, Dade 9  
+Coconut Creek, Broward 8  
+Dania, Broward 7  
+Palmetto Bay, Dade 7  
+North Lauderdale, Broward 6  
+Cooper City, Broward 6  
+Lauderhill, Broward 5  
+Coconut Grove, Dade 5  
+Key Largo, Monroe 4  
+Lauderdale Lakes, Broward 4  
+Surfside, Dade 3  
+Lighthouse Point, Broward 3  
+Hallandale Beach, Broward 2  
+Cutler Bay, Dade 2  
+Carol City, Dade 2  
+Unknown, Dade 2  
+Tavernier, Monroe 2  
+Miami Shores, Dade 2  
+Biscayne Park, Dade 2  
+Golden Beach, Dade 2  
+Florida City, Dade 2  
+Davie, Dade 1  
+Islamorada, Monroe 1  
+El Portal, Dade 1  
+North Bay Village, Dade 1  
+Aventura, Broward 1  
+Bay Harbor Islands, Dade 1  
+Lauderdale By The Sea, Broward 1  
+Summerland Key, Monroe 1  
+Pinecrest, Dade 1  
+Cleveland, Dade 1  
+Fisher Island, Dade 1  
