@@ -12,6 +12,7 @@ https://www.appropedia.org/Principles_for_an_Equitable_and_Effective_Crisis_Resp
 
 ## Focus Areas
 * Lack of facemasks, shields, and gowns for medical professionals
+  - https://www.medicalsupplydrive.com
 * Lack for testing for those infected
 * Businesses closing down due to lack of money and unemployment
 
