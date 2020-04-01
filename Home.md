@@ -1,8 +1,8 @@
 ## Links to consider
 
 * Guidelines before helping in a crisis: 
-  - https://www.appropedia.org/Principles_for_an_Equitable_and_Effective_Crisis_Response
   - https://jessicasand.com/ux/creating-tech-resources-for-disaster-response/
+  - https://www.appropedia.org/Principles_for_an_Equitable_and_Effective_Crisis_Response
 * Summary of all coronavirus information in South Florida: https://www.sun-sentinel.com/coronavirus/fl-ne-south-florida-coronavirus-survival-guide-20200322-omsr3ta3ifaaxczi6ntiml4qii-story.html
 * Testing sites: https://www.sun-sentinel.com/coronavirus/fl-ne-coronavirus-drive-through-testing-south-florida-20200320-vhu64lpmx5d7tjgr5zastjim3a-story.html
 
@@ -96,5 +96,5 @@ Cleveland, Dade 1
 Fisher Island, Dade 1  
 
 ## Hospitals
-https://www.sun-sentinel.com/coronavirus/fl-ne-florida-coronavirus-hospital-bed-capacities-maps-20200329-6thwslpdlvd37ieizzwed5vcfy-htmlstory.html
+* https://www.sun-sentinel.com/coronavirus/fl-ne-florida-coronavirus-hospital-bed-capacities-maps-20200329-6thwslpdlvd37ieizzwed5vcfy-htmlstory.html
 
