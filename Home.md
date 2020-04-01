@@ -98,3 +98,11 @@ Fisher Island, Dade 1
 ## Hospitals
 * https://www.sun-sentinel.com/coronavirus/fl-ne-florida-coronavirus-hospital-bed-capacities-maps-20200329-6thwslpdlvd37ieizzwed5vcfy-htmlstory.html
 
+## Florida Status (3/31/2020)
+* Total cases: 6,741
+* Expected peak: May 2, 2020
+* Available hospital beds: 20,184
+* Expected needed hospital beds at peak: 17,265
+* Hospital ICU beds available: 1,695
+* Expected needed ICU beds at peak: 2,612 (917 shortage)
+* Invasive ventilators needed at peak: 2,090
