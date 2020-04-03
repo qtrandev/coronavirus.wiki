@@ -108,6 +108,11 @@ Lauderdale By The Sea, Broward 1
 ## Hospitals
 * https://www.sun-sentinel.com/coronavirus/fl-ne-florida-coronavirus-hospital-bed-capacities-maps-20200329-6thwslpdlvd37ieizzwed5vcfy-htmlstory.html
 
+## Known Efforts
+
+* Pandemic of Love - https://www.pandemicoflove.com - [Coverage](https://www.sun-sentinel.com/coronavirus/heroes/fl-ne-pandemic-of-love-20200403-2kqgh6qwrved3cnalpvj5coamy-story.html)
+* Medical Supply Drive - https://www.medicalsupplydrive.com
+
 ## Florida Status (4/3/2020)
 * Total cases: 9,585
 * Expected peak: May 2, 2020
