@@ -118,11 +118,11 @@ Key Colony Beach, Monroe 1
 * Pandemic of Love - https://www.pandemicoflove.com - [Coverage](https://www.sun-sentinel.com/coronavirus/heroes/fl-ne-pandemic-of-love-20200403-2kqgh6qwrved3cnalpvj5coamy-story.html)
 * Medical Supply Drive - https://www.medicalsupplydrive.com
 
-## Florida Status (4/5/2020)
-* Total cases: 12,350
-* Expected peak: May 3, 2020
+## Florida Status (4/6/2020)
+* Total cases: 13,324
+* Expected peak: April 21, 2020
 * Available hospital beds: 20,184
-* Expected needed hospital beds at peak: 16,963
+* Expected needed hospital beds at peak: 13,168
 * Hospital ICU beds available: 1,695
-* Expected needed ICU beds at peak: 2,555 (860 shortage)
-* Invasive ventilators needed at peak: 2,044
+* Expected needed ICU beds at peak: 2,464 (769 shortage)
+* Invasive ventilators needed at peak: 2,095
