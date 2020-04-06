@@ -9,6 +9,8 @@
 ## Florida Department of Health
 
 * Dashboard: https://fdoh.maps.arcgis.com/apps/opsdashboard/index.html#/8d0de33f260d444c852a615dc7837c86
+  - Alternate link: https://experience.arcgis.com/experience/96dd742462124fa0b38ddedb9b25e429/
+  - View cases for Floria cities through the 'Cases by Zip code' tab.
 * PDF: (https://floridahealthcovid19.gov)
   - https://floridadisaster.org/globalassets/covid19/dailies/covid-19-data---daily-report-2020-04-03-0955.pdf
   - https://floridadisaster.org/globalassets/covid19/dailies/covid-19-data---daily-report-2020-03-31-1742.pdf
