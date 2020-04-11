@@ -31,84 +31,87 @@ https://wsvn.com/news/local/covid-19-cases-broken-down-by-city/
 
 Below are the amount of positive COVID-19, coronavirus, cases by city:
 
-Update 4/5/20 11:45 a.m.
+Update 4/10/20 11:30 p.m.
 
-Miami, Dade 2393  
-Hollywood, Broward 639  
-Hialeah, Dade 501  
-Fort Lauderdale, Broward 440  
-Miami Beach, Dade 361  
-Homestead, Dade 145  
-Miramar, Broward 102  
-Miami Gardens, Dade 96  
-Pompano Beach, Broward 87  
-North Miami Beach, Dade 76  
-Coral Gables, Dade 67  
-Weston, Broward 57  
-Davie, Broward 54  
-Coral Springs, Broward 52  
-Plantation, Broward 51  
-North Miami, Dade 50  
-Doral, Dade 46  
-Opa Locka, Dade 45  
-Key Biscayne, Dade 39  
-Aventura, Dade 38  
-Sunrise, Broward 35  
-South Miami, Dade 34  
-Tamarac, Broward 33  
-Deerfield Beach, Broward 32  
-Hallandale, Broward 32  
-Wilton Manors, Broward 32  
-Oakland Park, Broward 29  
-Land O Lakes, Pasco 26  
-Pembroke Pines, Broward 26  
-Missing Dade, 24  
-Key West, Monroe 23  
-Missing, Broward 20  
-Miami Lakes, Dade 19  
-Parkland, Broward 16  
-North Lauderdale, Broward 15  
-Margate Broward, 15  
-Dania Broward, 13  
-Cooper City, Broward 12  
-Coconut Creek, Broward 12  
+Miami, Dade 3,713  
+Hollywood, Broward 866  
+Hialeah, Dade 740  
+Fort Lauderdale, Broward 583  
+Miami Beach, Dade 479  
+Homestead, Dade 219  
+Miami Gardens, Dade 159  
+Miramar, Broward 156  
+Pompano Beach, Broward 153  
+North Miami Beach, Dade 120  
+Coral Springs, Broward 88  
+Doral, Dade 81  
+Davie, Broward 80  
+Coral Gables, Dade 78  
+North Miami, Dade 77  
+Opa Locka, Dade 75  
+Weston, Broward 70  
+Sunrise, Broward 65  
+Plantation, Broward 64  
+Aventura, Dade 57  
+Hallandale, Broward 54  
+Tamarac, Broward 53  
+Key Biscayne, Dade 50  
+Deerfield Beach, Broward 45  
+Pembroke Pines, Broward 40  
+Oakland Park, Broward 37  
+South Miami, Dade 37  
+Missing, Dade 37  
+Wilton Manors, Broward 33  
+Miami Lakes, Dade 30  
+Key West, Monroe 26  
+North Lauderdale, Broward 25  
+Margate, Broward 25  
+Coconut Creek, Broward 24  
+Parkland, Broward 20  
+Missing, Broward 19  
+Cooper City, Broward 17  
+Dania, Broward 16  
+Lauderhill, Broward 13  
+Palmetto Bay, Dade 13  
+Florida City, Dade 13  
 Bal Harbour, Dade 11  
-Palmetto Bay, Dade 11  
-Lauderhill, Broward 10  
-Florida City, Dade 6  
-Coconut Grove, Dade 6  
-Miami Shores, Dade 6  
+Key Largo, Monroe 10  
+El Portal, Dade 8  
+Coconut Grove, Dade 7  
+Carol City, Dade 6  
+Lauderdale Lakes, Broward 6  
 Pinecrest, Dade 6  
-Key Largo, Monroe 5  
-Tavernier, Monroe 4  
-Surfside, Dade 4  
+Miami Shores, Dade 6  
+Tavernier, Monroe 5  
+West Miami, Dade 5  
+Surfside, Dade 5  
+Biscayne Park, Dade 4  
 Lighthouse Point, Broward 4  
+North Bay Village, Dade 4  
 Medley, Dade 3  
-Carol City, Dade 3  
-West Miami, Dade 3  
-Bay Harbor Islands, Dade 3  
-North Bay Village, Dade 3  
-Cutler Bay, Dade 2  
-Sunny Isles Beach, Dade 2  
+Hallandale Beach, Broward 3  
+Golden Beach, Dade 3  
+Marathon, Monroe 3  
+Sunny Isles Beach, Dade 3  
 Miami Springs, Dade 2  
-Biscayne Park, Dade 2  
+Bay Harbor Islands, Dade 2  
+Southwest Ranches, Broward 2  
+Lauderdale By The Sea, Broward 2  
 Unknown, Dade 2  
-El Portal, Dade 2  
-Golden Beach, Dade 2  
-Hallandale Beach, Broward 2  
-Pembroke Pines, Broward 2  
+Missing, Monroe 2  
+Laud By Sea, Broward 1  
+Key Colony Beach, Monroe 1  
+Davie, Dade 1  
+Cutler Bay, Dade 1  
+Sweetwater, Dade 1  
+Summerland Key, Monroe 1  
 Fisher Island, Dade 1  
 Islamorada, Monroe 1  
-Cleveland, Dade 1  
-Summerland Key, Monroe 1  
-Davie, Dade 1  
-Hallandale, Dade 1  
-Laud By Sea, Broward 1  
-Missing, Monroe 1  
-Marathon, Monroe 1  
-Sweetwater, Dade 1  
-Lauderdale By The Sea, Broward 1  
-Key Colony Beach, Monroe 1  
+Naranja, Dade 1  
+Sw Ranches, Broward 1  
+Pooler, Broward 1  
+Hallandale, Broward 1  
+Bay Harbor Island, Dade 1  
 
 ## Hospitals
 * https://www.sun-sentinel.com/coronavirus/fl-ne-florida-coronavirus-hospital-bed-capacities-maps-20200329-6thwslpdlvd37ieizzwed5vcfy-htmlstory.html
